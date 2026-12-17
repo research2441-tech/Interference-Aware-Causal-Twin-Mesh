@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If this software is used, please cite it as below."
+title: "Interference-Aware Causal Digital Twin Meshes with Exposure-Conditional Certification for Self-Governing Cloud-Edge Networks (code)"
+version: 0.0.1
+license: MIT
+authors:
+  - family-names: Sivagami
+    given-names: V. M.
+    affiliation: "Department of Information Technology, Sri Venkateswara College of Engineering, Sriperumbudur"
+  - family-names: Sandhya
+    given-names: M. K.
+    affiliation: "Department of Computer Science and Engineering, Meenakshi Sundararajan Engineering College, Chennai"
+  - family-names: Vidhya
+    given-names: V.
+    affiliation: "Department of Information Technology, Sri Venkateswara College of Engineering, Sriperumbudur"
+keywords:
+  - digital twin
+  - cloud-edge networks
+  - interference
+  - conformal prediction
+  - multi-agent control
